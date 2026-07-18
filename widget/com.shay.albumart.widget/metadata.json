@@ -1,0 +1,13 @@
+{
+    "KPlugin": {
+        "Id": "com.shay.albumart.widget",
+        "Name": "Album Art Layer",
+        "Description": "A lightweight click-through layer for your playing album art",
+        "Icon": "multimedia-audio-player",
+        "Category": "Multimedia",
+        "ServiceTypes": ["Plasma/Applet"],
+        "Version": "1.0",
+        "Website": ""
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
