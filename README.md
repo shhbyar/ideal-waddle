@@ -11,5 +11,5 @@ Make the `extractor.sh` executable: `chmod +x extractor.sh`.
 
 Set the extractor as a `status_display_program` in cmus:
 
-in cmus: `:set status_display_program=/path/to/extracter.sh`
+in cmus: `:set status_display_program=/path/to/extractor.sh`
 
