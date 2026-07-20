@@ -6,7 +6,7 @@ PlasmoidItem {
     id: root
     
     // Hide the standard widget background box entirely
-Plasmoid.backgroundHints: Plasmoid.NoBackground
+    Plasmoid.backgroundHints: "Plasmoid.NoBackground"
     // Set the default desktop widget sizing rules
     width: 300
     height: 300
